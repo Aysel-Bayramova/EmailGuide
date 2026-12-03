@@ -1,0 +1,659 @@
+
+/* Ümumi parametrlər */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #ffffff;
+    color: #26344a;
+    line-height: 1.7;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    font-family: inherit;
+}
+
+/* Naviqasiya */
+header {
+    width: 100%;
+    background: #ffffff;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.06);
+}
+
+.navbar {
+    max-width: 1250px;
+    margin: auto;
+    padding: 18px 25px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: 800;
+    color: #2463d5;
+}
+
+.logo i {
+    margin-right: 8px;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    list-style: none;
+}
+
+.nav-links a {
+    font-size: 14px;
+    font-weight: 600;
+    color: #46546b;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #2463d5;
+}
+
+.menu-btn {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 24px;
+    color: #2463d5;
+    cursor: pointer;
+}
+
+/* Ana səhifə */
+.hero {
+    min-height: 570px;
+    padding: 80px max(7%, calc((100% - 1150px) / 2));
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    background: linear-gradient(120deg, #edf4ff, #f7faff);
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.tag {
+    display: inline-block;
+    background: #dce9ff;
+    color: #2463d5;
+    padding: 8px 17px;
+    border-radius: 30px;
+    font-size: 13px;
+    font-weight: 700;
+    margin-bottom: 22px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    line-height: 1.2;
+    color: #172c50;
+    margin-bottom: 22px;
+}
+
+.hero-content p {
+    color: #65748a;
+    font-size: 16px;
+    margin-bottom: 30px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 13px 23px;
+    border-radius: 9px;
+    font-size: 14px;
+    font-weight: 700;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.primary-btn {
+    background: #2463d5;
+    color: white;
+}
+
+.primary-btn:hover {
+    background: #174db0;
+    transform: translateY(-3px);
+}
+
+.secondary-btn {
+    border: 1px solid #2463d5;
+    color: #2463d5;
+    background: transparent;
+}
+
+.secondary-btn:hover {
+    background: #2463d5;
+    color: white;
+}
+
+/* Ana səhifənin təsviri */
+.hero-image {
+    width: 340px;
+    height: 340px;
+    background: linear-gradient(145deg, #c9ddff, #eaf2ff);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    flex-shrink: 0;
+}
+
+.mail-circle {
+    width: 210px;
+    height: 210px;
+    border-radius: 50%;
+    background: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 15px 40px rgba(36,99,213,0.15);
+}
+
+.mail-circle i {
+    font-size: 105px;
+    color: #2463d5;
+}
+
+.floating-icon {
+    position: absolute;
+    width: 65px;
+    height: 65px;
+    border-radius: 18px;
+    background: white;
+    color: #2463d5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 27px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+}
+
+.icon-one {
+    top: 20px;
+    right: 10px;
+}
+
+.icon-two {
+    bottom: 20px;
+    left: 0;
+}
+
+/* Ümumi bölmələr */
+.section {
+    padding: 85px 7%;
+}
+
+.section-heading {
+    text-align: center;
+    max-width: 650px;
+    margin: 0 auto 50px;
+}
+
+.section-heading span {
+    color: #2463d5;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.section-heading h2 {
+    font-size: 34px;
+    color: #172c50;
+    margin: 10px 0;
+}
+
+.section-heading p {
+    color: #758198;
+}
+
+/* E-mail haqqında */
+.about-content {
+    max-width: 1100px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: center;
+}
+
+.about-text h3 {
+    font-size: 25px;
+    color: #172c50;
+    margin-bottom: 15px;
+}
+
+.about-text p {
+    color: #65748a;
+    margin-bottom: 15px;
+}
+
+.email-example {
+    padding: 40px 25px;
+    background: #f0f5ff;
+    border-radius: 20px;
+    text-align: center;
+}
+
+.email-example > i {
+    font-size: 55px;
+    color: #2463d5;
+    margin-bottom: 15px;
+}
+
+.email-example h3 {
+    color: #172c50;
+    margin-bottom: 20px;
+}
+
+.email-address {
+    display: inline-block;
+    background: white;
+    padding: 13px 18px;
+    border-radius: 10px;
+    font-size: 19px;
+    font-weight: 700;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+}
+
+.email-address b {
+    color: #2463d5;
+    margin: 0 4px;
+}
+
+.email-example p {
+    font-size: 13px;
+    color: #758198;
+    margin-top: 18px;
+}
+
+/* Xidmət kartları */
+.services-section {
+    background: #f7f9fd;
+}
+
+.service-cards {
+    max-width: 1100px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.service-card {
+    background: white;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.04);
+    transition: 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 30px rgba(36,99,213,0.1);
+}
+
+.service-icon {
+    width: 60px;
+    height: 60px;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 27px;
+    margin-bottom: 20px;
+}
+
+.gmail {
+    background: #ffecec;
+    color: #df4545;
+}
+
+.outlook {
+    background: #e8f2ff;
+    color: #1674d1;
+}
+
+.yahoo {
+    background: #f1eaff;
+    color: #673ab7;
+}
+
+.service-card h3 {
+    color: #172c50;
+    font-size: 21px;
+    margin-bottom: 10px;
+}
+
+.service-card p {
+    color: #758198;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.service-card a {
+    color: #2463d5;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+/* Yaradılma mərhələləri */
+.steps-container {
+    max-width: 1100px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.step-card {
+    position: relative;
+    background: #f5f8ff;
+    border-radius: 16px;
+    padding: 30px 25px;
+    transition: 0.3s;
+}
+
+.step-card:hover {
+    background: #eaf1ff;
+    transform: translateY(-5px);
+}
+
+.step-number {
+    position: absolute;
+    top: 18px;
+    right: 20px;
+    color: #b7c9e9;
+    font-size: 28px;
+    font-weight: 800;
+}
+
+.step-card > i {
+    font-size: 35px;
+    color: #2463d5;
+    margin-bottom: 20px;
+}
+
+.step-card h3 {
+    font-size: 19px;
+    color: #172c50;
+    margin-bottom: 10px;
+}
+
+.step-card p {
+    font-size: 14px;
+    color: #758198;
+}
+
+/* Təhlükəsizlik */
+.security-section {
+    background: #f7f9fd;
+}
+
+.security-grid {
+    max-width: 1100px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.security-card {
+    background: white;
+    padding: 30px;
+    text-align: center;
+    border-radius: 16px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.04);
+}
+
+.security-card i {
+    font-size: 38px;
+    color: #2463d5;
+    margin-bottom: 18px;
+}
+
+.security-card h3 {
+    color: #172c50;
+    margin-bottom: 10px;
+}
+
+.security-card p {
+    font-size: 14px;
+    color: #758198;
+}
+
+/* Test */
+.quiz-section {
+    background: #edf4ff;
+}
+
+.quiz-box {
+    max-width: 650px;
+    margin: auto;
+    background: white;
+    padding: 35px;
+    border-radius: 18px;
+    box-shadow: 0 10px 35px rgba(0,0,0,0.06);
+}
+
+.quiz-box h3 {
+    color: #172c50;
+    margin-bottom: 25px;
+}
+
+.quiz-options {
+    display: grid;
+    gap: 12px;
+}
+
+.option {
+    width: 100%;
+    text-align: left;
+    padding: 14px 18px;
+    background: #f5f7fc;
+    border: 1px solid #e1e7f1;
+    border-radius: 9px;
+    color: #46546b;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.option:hover {
+    border-color: #2463d5;
+    background: #edf4ff;
+}
+
+.option.correct {
+    background: #e2f7e9;
+    border-color: #36a65c;
+    color: #208343;
+}
+
+.option.wrong {
+    background: #ffeded;
+    border-color: #df4545;
+    color: #c83232;
+}
+
+#quizResult {
+    margin: 18px 0;
+    font-weight: 700;
+}
+
+/* Footer */
+footer {
+    background: #172c50;
+    color: white;
+    padding: 45px 7%;
+    text-align: center;
+}
+
+.footer-content .logo {
+    color: white;
+    display: inline-block;
+    margin-bottom: 15px;
+}
+
+.footer-content p {
+    color: #bdc9dd;
+    font-size: 14px;
+}
+
+.copyright {
+    margin-top: 25px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255,255,255,0.15);
+}
+
+/* Telefon və planşet görünüşü */
+@media (max-width: 950px) {
+    .nav-links {
+        gap: 12px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .hero-image {
+        width: 270px;
+        height: 270px;
+    }
+
+    .mail-circle {
+        width: 170px;
+        height: 170px;
+    }
+
+    .mail-circle i {
+        font-size: 80px;
+    }
+}
+
+@media (max-width: 750px) {
+    .navbar {
+        padding: 15px 20px;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 70px;
+        left: 0;
+        width: 100%;
+        background: white;
+        flex-direction: column;
+        padding: 20px;
+        box-shadow: 0 8px 15px rgba(0,0,0,0.08);
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .nav-links a {
+        font-size: 15px;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 65px 25px;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .hero-image {
+        width: 240px;
+        height: 240px;
+    }
+
+    .mail-circle {
+        width: 155px;
+        height: 155px;
+    }
+
+    .mail-circle i {
+        font-size: 70px;
+    }
+
+    .section {
+        padding: 65px 22px;
+    }
+
+    .section-heading h2 {
+        font-size: 28px;
+    }
+
+    .about-content,
+    .service-cards,
+    .steps-container,
+    .security-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .quiz-box {
+        padding: 25px 18px;
+    }
+}
+
+@media (max-width: 400px) {
+    .hero h1 {
+        font-size: 29px;
+    }
+
+    .hero-buttons .btn {
+        width: 100%;
+    }
+
+    .email-address {
+        font-size: 15px;
+    }
+}

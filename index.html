@@ -1,0 +1,264 @@
+
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EmailGuide - Elektron Ünvan Bələdçisi</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Naviqasiya menyusu -->
+    <header>
+        <nav class="navbar">
+            <a href="#home" class="logo">
+                <i class="fa-solid fa-envelope"></i>
+                EmailGuide
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="#home">Ana səhifə</a></li>
+                <li><a href="#about">E-mail nədir?</a></li>
+                <li><a href="#services">Xidmətlər</a></li>
+                <li><a href="#steps">Yaradılma mərhələləri</a></li>
+                <li><a href="#security">Təhlükəsizlik</a></li>
+                <li><a href="#quiz">Test</a></li>
+            </ul>
+
+            <button class="menu-btn" id="menuBtn">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Ana səhifə -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <span class="tag">Rəqəmsal dünyaya ilk addım</span>
+
+            <h1>Elektron ünvanın yaradılması və istifadəsi</h1>
+
+            <p>
+                Elektron poçtun nə olduğunu öyrənin, onun
+                yaradılma mərhələləri ilə tanış olun və rəqəmsal
+                ünsiyyətin imkanlarını kəşf edin.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#about" class="btn primary-btn">
+                    Öyrənməyə başla
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+                <a href="#steps" class="btn secondary-btn">
+                    Yaradılma mərhələləri
+                </a>
+            </div>
+        </div>
+
+        <div class="hero-image">
+            <div class="mail-circle">
+                <i class="fa-solid fa-envelope-open-text"></i>
+            </div>
+            <div class="floating-icon icon-one">
+                <i class="fa-solid fa-paper-plane"></i>
+            </div>
+            <div class="floating-icon icon-two">
+                <i class="fa-solid fa-at"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- E-mail haqqında -->
+    <section class="section" id="about">
+        <div class="section-heading">
+            <span>ÜMUMİ MƏLUMAT</span>
+            <h2>Elektron ünvan nədir?</h2>
+            <p>Elektron poçt haqqında əsas məlumatlarla tanış olun.</p>
+        </div>
+
+        <div class="about-content">
+            <div class="about-text">
+                <h3>Rəqəmsal ünsiyyət vasitəsi</h3>
+                <p>
+                    Elektron ünvan (E-mail) internet vasitəsilə
+                    elektron məktubların göndərilməsi və qəbul
+                    edilməsi üçün istifadə olunan fərdi ünvandır.
+                    O, insanların və təşkilatların sürətli şəkildə
+                    məlumat mübadiləsi aparmasına imkan yaradır.
+                </p>
+                <p>
+                    Elektron poçt vasitəsilə mətn, şəkil, sənəd
+                    və digər faylları göndərmək mümkündür.
+                    Bu texnologiya təhsil, iş və gündəlik
+                    ünsiyyətdə geniş istifadə olunur.
+                </p>
+            </div>
+
+            <div class="email-example">
+                <i class="fa-solid fa-at"></i>
+                <h3>Elektron ünvanın quruluşu</h3>
+                <div class="email-address">
+                    <span>example</span><b>@</b><span>gmail.com</span>
+                </div>
+                <p>İstifadəçi adı + @ simvolu + domen adı</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Elektron poçt xidmətləri -->
+    <section class="section services-section" id="services">
+        <div class="section-heading">
+            <span>ELEKTRON POÇT PLATFORMALARI</span>
+            <h2>Ən məşhur e-mail xidmətləri</h2>
+            <p>Elektron ünvan yaratmaq üçün istifadə olunan platformalar.</p>
+        </div>
+
+        <div class="service-cards">
+            <div class="service-card">
+                <div class="service-icon gmail">
+                    <i class="fa-solid fa-envelope"></i>
+                </div>
+                <h3>Gmail</h3>
+                <p>Google tərəfindən təqdim olunan geniş istifadə edilən elektron poçt xidmətidir.</p>
+                <a href="https://mail.google.com/" target="_blank">Sayta keçid <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon outlook">
+                    <i class="fa-brands fa-microsoft"></i>
+                </div>
+                <h3>Outlook</h3>
+                <p>Microsoft şirkətinin elektron poçt və kommunikasiya platformasıdır.</p>
+                <a href="https://outlook.live.com/" target="_blank">Sayta keçid <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon yahoo">
+                    <i class="fa-solid fa-paper-plane"></i>
+                </div>
+                <h3>Yahoo Mail</h3>
+                <p>Elektron məktubların göndərilməsi və qəbul edilməsi üçün istifadə olunur.</p>
+                <a href="https://mail.yahoo.com/" target="_blank">Sayta keçid <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Yaradılma mərhələləri -->
+    <section class="section" id="steps">
+        <div class="section-heading">
+            <span>ADDIM-ADDIM BƏLƏDÇİ</span>
+            <h2>Elektron ünvan necə yaradılır?</h2>
+            <p>Elektron poçt hesabının yaradılmasının əsas mərhələləri.</p>
+        </div>
+
+        <div class="steps-container">
+            <div class="step-card">
+                <div class="step-number">01</div>
+                <i class="fa-solid fa-globe"></i>
+                <h3>Platformanı seçin</h3>
+                <p>Gmail, Outlook və ya digər elektron poçt xidmətlərindən birini seçin.</p>
+            </div>
+
+            <div class="step-card">
+                <div class="step-number">02</div>
+                <i class="fa-solid fa-user-plus"></i>
+                <h3>Qeydiyyata başlayın</h3>
+                <p>Platformada hesab yaratmaq bölməsinə daxil olun.</p>
+            </div>
+
+            <div class="step-card">
+                <div class="step-number">03</div>
+                <i class="fa-solid fa-id-card"></i>
+                <h3>Məlumatları daxil edin</h3>
+                <p>Tələb olunan şəxsi məlumatları və istifadəçi adını qeyd edin.</p>
+            </div>
+
+            <div class="step-card">
+                <div class="step-number">04</div>
+                <i class="fa-solid fa-shield-halved"></i>
+                <h3>Hesabı təsdiqləyin</h3>
+                <p>Platformanın tələb etdiyi təhlükəsizlik və təsdiqləmə mərhələlərini tamamlayın.</p>
+            </div>
+
+            <div class="step-card">
+                <div class="step-number">05</div>
+                <i class="fa-solid fa-circle-check"></i>
+                <h3>Hesabdan istifadə edin</h3>
+                <p>Elektron poçt hesabınıza daxil olaraq məktub göndərib qəbul edə bilərsiniz.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Təhlükəsizlik -->
+    <section class="section security-section" id="security">
+        <div class="section-heading">
+            <span>HESABIN QORUNMASI</span>
+            <h2>Elektron poçt təhlükəsizliyi</h2>
+            <p>Hesabınızı qorumaq üçün vacib qaydalar.</p>
+        </div>
+
+        <div class="security-grid">
+            <div class="security-card">
+                <i class="fa-solid fa-key"></i>
+                <h3>Güclü şifrə</h3>
+                <p>Çətin təxmin edilən və digər hesablarda istifadə olunmayan şifrə seçin.</p>
+            </div>
+
+            <div class="security-card">
+                <i class="fa-solid fa-mobile-screen-button"></i>
+                <h3>İki mərhələli təsdiqləmə</h3>
+                <p>Əlavə təsdiqləmə üsulunu aktivləşdirərək hesabınızı qoruyun.</p>
+            </div>
+
+            <div class="security-card">
+                <i class="fa-solid fa-triangle-exclamation"></i>
+                <h3>Şübhəli keçidlər</h3>
+                <p>Naməlum şəxslərdən gələn şübhəli keçidlərə daxil olmayın.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Test -->
+    <section class="section quiz-section" id="quiz">
+        <div class="section-heading">
+            <span>BİLİKLƏRİNİ YOXLА</span>
+            <h2>Kiçik bilik testi</h2>
+            <p>Öyrəndiklərinizi yoxlamağa hazırsınız?</p>
+        </div>
+
+        <div class="quiz-box">
+            <h3 id="question">Elektron ünvan nə üçün istifadə olunur?</h3>
+
+            <div class="quiz-options" id="options">
+                <button class="option">Şəkil redaktə etmək</button>
+                <button class="option">Elektron məktub göndərmək</button>
+                <button class="option">Video montaj etmək</button>
+            </div>
+
+            <p id="quizResult"></p>
+
+            <button class="btn primary-btn" id="nextQuestion">
+                Növbəti sual
+            </button>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <a href="#home" class="logo">
+                <i class="fa-solid fa-envelope"></i>
+                EmailGuide
+            </a>
+
+            <p>Elektron poçt haqqında öyrənmək üçün sadə və faydalı bələdçi.</p>
+            <p class="copyright">© 2026 EmailGuide. Bütün hüquqlar qorunur.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
